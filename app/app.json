@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Crew Open Days",
+    "slug": "crew-open-days",
+    "scheme": "crewopendays",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "lol.undici.crewopendays", "infoPlist": { "ITSAppUsesNonExemptEncryption": false } },
+    "android": {
+      "package": "lol.undici.crewopendays",
+      "adaptiveIcon": { "backgroundColor": "#102848", "foregroundImage": "./assets/android-icon-foreground.png", "monochromeImage": "./assets/android-icon-monochrome.png" },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": { "favicon": "./assets/favicon.png", "output": "static", "bundler": "metro" },
+    "plugins": [
+      "expo-web-browser",
+      ["expo-router", { "asyncRoutes": false }],
+      "expo-font",
+      ["expo-splash-screen", { "image": "./assets/splash-icon.png", "backgroundColor": "#102848", "imageWidth": 220 }],
+      ["expo-notifications", { "icon": "./assets/android-icon-monochrome.png", "color": "#B8913A" }]
+    ]
+  }
+}
