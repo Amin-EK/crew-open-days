@@ -4,6 +4,13 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { places, regions } from './places.mjs';
 
+/** One tidy line. Drops stray quotes, and a contact person's name when a page lists one after the street. */
+function cleanVenue(raw) {
+  const lines = raw.split('\n').map((l) => l.replace(/["“”]/g, '').trim()).filter(Boolean);
+  const kept = lines.filter((l, n) => !(n > 0 && /\d/.test(lines.slice(0, n).join(' ')) && /^\p{Lu}\p{Ll}+ \p{Lu}\p{Ll}+,$/u.test(l)));
+  return kept.map((l) => l.replace(/[,\s]+$/, '')).join(', ');
+}
+
 const OUT = fileURLToPath(new URL('../data/open-days.json', import.meta.url));
 const APP_COPY = fileURLToPath(new URL('../app/src/data/open-days.json', import.meta.url));
 const UA = 'Mozilla/5.0 (compatible; CrewOpenDaysBot/1.0)';
@@ -73,7 +80,7 @@ const collectors = {
       return {
         city: cityName(label.split(',')[0].trim()), country, type: walkIn ? 'walk-in' : 'invite',
         date: iso(year, m, +d), time: time24(text(b.match(/class="_time">([^<]*)/)?.[1] ?? '')),
-        venue: (walkIn && address && text(address)) || null, map: walkIn && pin ? pin[1] : null,
+        venue: (walkIn && address && cleanVenue(text(address))) || null, map: walkIn && pin ? pin[1] : null,
         apply: 'https://www.emiratesgroupcareers.com/cabin-crew/',
       };
     });
