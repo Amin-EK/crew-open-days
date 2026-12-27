@@ -1,59 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-26T19:26:11.530Z",
+ "updated": "2026-12-27T11:50:07.194Z",
  "sources": {
   "emirates": {
    "ok": true,
-   "checked": "2026-12-26T19:26:11.530Z",
-   "count": 102
+   "checked": "2026-12-27T11:50:07.194Z",
+   "count": 100
   },
   "etihad": {
    "ok": true,
-   "checked": "2026-12-26T19:26:11.530Z",
+   "checked": "2026-12-27T11:50:07.194Z",
    "count": 8
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-26T19:26:11.530Z",
+   "checked": "2026-12-27T11:50:07.194Z",
    "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-26T19:26:11.530Z",
+   "checked": "2026-12-27T11:50:07.194Z",
    "count": 17
   }
  },
  "events": [
-  {
-   "id": "emirates_ankara_2026-12-26_invite",
-   "airline": "emirates",
-   "full": false,
-   "city": "Ankara",
-   "country": "Turkey",
-   "type": "invite",
-   "date": "2026-12-26",
-   "time": "09:00",
-   "venue": null,
-   "map": null,
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2026-12",
-   "region": "Europe"
-  },
-  {
-   "id": "emirates_casablanca_2026-12-26_invite",
-   "airline": "emirates",
-   "full": false,
-   "city": "Casablanca",
-   "country": "Morocco",
-   "type": "invite",
-   "date": "2026-12-26",
-   "time": "09:00",
-   "venue": null,
-   "map": null,
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2026-12",
-   "region": "Africa"
-  },
   {
    "id": "wizzair_chisinau_2026-12-28_register",
    "airline": "wizzair",
