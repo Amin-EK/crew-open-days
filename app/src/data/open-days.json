@@ -1,25 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-27T11:50:07.194Z",
+ "updated": "2026-12-27T19:49:50.750Z",
  "sources": {
-  "emirates": {
-   "ok": true,
-   "checked": "2026-12-27T11:50:07.194Z",
-   "count": 100
-  },
   "etihad": {
    "ok": true,
-   "checked": "2026-12-27T11:50:07.194Z",
+   "checked": "2026-12-27T19:49:50.750Z",
    "count": 8
+  },
+  "emirates": {
+   "ok": true,
+   "checked": "2026-12-27T19:49:50.750Z",
+   "count": 100
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-27T11:50:07.194Z",
+   "checked": "2026-12-27T19:49:50.750Z",
    "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-27T11:50:07.194Z",
+   "checked": "2026-12-27T19:49:50.750Z",
    "count": 17
   }
  },
