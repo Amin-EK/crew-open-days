@@ -1,25 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-27T19:49:50.750Z",
+ "updated": "2026-12-28T14:21:14.918Z",
  "sources": {
-  "etihad": {
-   "ok": true,
-   "checked": "2026-12-27T19:49:50.750Z",
-   "count": 8
-  },
   "emirates": {
    "ok": true,
-   "checked": "2026-12-27T19:49:50.750Z",
-   "count": 100
+   "checked": "2026-12-28T14:21:14.918Z",
+   "count": 101
+  },
+  "etihad": {
+   "ok": true,
+   "checked": "2026-12-28T14:21:14.918Z",
+   "count": 8
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-27T19:49:50.750Z",
-   "count": 12
+   "checked": "2026-12-28T14:21:14.918Z",
+   "count": 13
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-27T19:49:50.750Z",
+   "checked": "2026-12-28T14:21:14.918Z",
    "count": 17
   }
  },
@@ -1405,6 +1405,21 @@
    "region": "Europe"
   },
   {
+   "id": "emirates_ankara_2027-01-21_invite",
+   "airline": "emirates",
+   "full": false,
+   "city": "Ankara",
+   "country": "Turkey",
+   "type": "invite",
+   "date": "2027-01-21",
+   "time": "09:00",
+   "venue": null,
+   "map": null,
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
+  },
+  {
    "id": "emirates_london-heathrow_2027-01-21_walk-in",
    "airline": "emirates",
    "full": false,
@@ -1671,6 +1686,21 @@
    "venue": "Hilton Garden Inn Vilnius City Center, Gedimino av. 44B-1, LT-01110 Vilnius",
    "map": "https://maps.app.goo.gl/PQd26AdHg9fBTzig7",
    "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
+  },
+  {
+   "id": "wizzair_chisinau_2027-01-26_register",
+   "airline": "wizzair",
+   "full": false,
+   "city": "Chisinau",
+   "country": "Moldova",
+   "type": "register",
+   "date": "2027-01-26",
+   "time": "10:00",
+   "venue": "Berd's Hotel, Chisinau MD, Bulevardul Dimitrie Cantemir 12, MD-2001, Moldova",
+   "map": null,
+   "apply": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-26-January-2027-2026/1458475133/",
    "month": "2027-01",
    "region": "Europe"
   },
