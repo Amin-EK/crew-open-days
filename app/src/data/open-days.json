@@ -1,74 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-28T14:21:14.918Z",
+ "updated": "2026-12-29T00:12:42.825Z",
  "sources": {
   "emirates": {
    "ok": true,
-   "checked": "2026-12-28T14:21:14.918Z",
-   "count": 101
+   "checked": "2026-12-29T00:12:42.825Z",
+   "count": 99
   },
   "etihad": {
    "ok": true,
-   "checked": "2026-12-28T14:21:14.918Z",
+   "checked": "2026-12-29T00:12:42.825Z",
    "count": 8
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-28T14:21:14.918Z",
-   "count": 13
+   "checked": "2026-12-29T00:12:42.825Z",
+   "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-28T14:21:14.918Z",
+   "checked": "2026-12-29T00:12:42.825Z",
    "count": 17
   }
  },
  "events": [
-  {
-   "id": "wizzair_chisinau_2026-12-28_register",
-   "airline": "wizzair",
-   "full": false,
-   "city": "Chisinau",
-   "country": "Moldova",
-   "type": "register",
-   "date": "2026-12-28",
-   "time": "10:00",
-   "venue": "Hotel Courtyard by Marriott Chisinau, Strada Arborilor 21/A, Chisinau 2025 Moldova",
-   "map": null,
-   "apply": "https://careers.wizzair.com/job/Chisinau-Cabin-Crew-Recruitment-Day-Chisinau-28-December-2026-2026/1454337033/",
-   "month": "2026-12",
-   "region": "Europe"
-  },
-  {
-   "id": "emirates_istanbul_2026-12-28_invite",
-   "airline": "emirates",
-   "full": false,
-   "city": "Istanbul",
-   "country": "Turkey",
-   "type": "invite",
-   "date": "2026-12-28",
-   "time": "09:00",
-   "venue": null,
-   "map": null,
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2026-12",
-   "region": "Europe"
-  },
-  {
-   "id": "emirates_mumbai_2026-12-28_invite",
-   "airline": "emirates",
-   "full": false,
-   "city": "Mumbai",
-   "country": "India",
-   "type": "invite",
-   "date": "2026-12-28",
-   "time": "09:00",
-   "venue": null,
-   "map": null,
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2026-12",
-   "region": "Asia"
-  },
   {
    "id": "emirates_kolkata_2026-12-29_invite",
    "airline": "emirates",
