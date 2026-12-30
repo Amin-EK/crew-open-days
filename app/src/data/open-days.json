@@ -1,44 +1,29 @@
 {
  "version": 1,
- "updated": "2026-12-29T21:51:03.602Z",
+ "updated": "2026-12-30T12:52:51.351Z",
  "sources": {
   "emirates": {
    "ok": true,
-   "checked": "2026-12-29T21:51:03.602Z",
-   "count": 100
+   "checked": "2026-12-30T12:52:51.351Z",
+   "count": 103
   },
   "etihad": {
    "ok": true,
-   "checked": "2026-12-29T21:51:03.602Z",
+   "checked": "2026-12-30T12:52:51.351Z",
    "count": 8
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-29T21:51:03.602Z",
+   "checked": "2026-12-30T12:52:51.351Z",
    "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-29T21:51:03.602Z",
+   "checked": "2026-12-30T12:52:51.351Z",
    "count": 17
   }
  },
  "events": [
-  {
-   "id": "emirates_kolkata_2026-12-29_invite",
-   "airline": "emirates",
-   "full": false,
-   "city": "Kolkata",
-   "country": "India",
-   "type": "invite",
-   "date": "2026-12-29",
-   "time": "09:00",
-   "venue": null,
-   "map": null,
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2026-12",
-   "region": "Asia"
-  },
   {
    "id": "emirates_astana_2027-01-03_invite",
    "airline": "emirates",
@@ -370,6 +355,21 @@
    "region": "Asia"
   },
   {
+   "id": "emirates_reykjavik_2027-01-07_walk-in",
+   "airline": "emirates",
+   "full": false,
+   "city": "Reykjavik",
+   "country": "Iceland",
+   "type": "walk-in",
+   "date": "2027-01-07",
+   "time": "09:00",
+   "venue": "Iceland Parliament Hotel, Curio Collection by Hilton - Thorvaldsenstræti 2-6, 101 Reykjavík, Iceland",
+   "map": "https://maps.app.goo.gl/xW7Vw6ESAJ3mP5g59",
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
+  },
+  {
    "id": "wizzair_tirana_2027-01-07_register",
    "airline": "wizzair",
    "full": false,
@@ -548,6 +548,21 @@
    "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
    "month": "2027-01",
    "region": "North America"
+  },
+  {
+   "id": "emirates_shenzhen_2027-01-10_invite",
+   "airline": "emirates",
+   "full": false,
+   "city": "Shenzhen",
+   "country": "China",
+   "type": "invite",
+   "date": "2027-01-10",
+   "time": "09:00",
+   "venue": null,
+   "map": null,
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Asia"
   },
   {
    "id": "emirates_auckland_2027-01-11_walk-in",
@@ -1870,6 +1885,21 @@
    "region": "Europe"
   },
   {
+   "id": "emirates_venice_2027-01-29_walk-in",
+   "airline": "emirates",
+   "full": false,
+   "city": "Venice",
+   "country": "Italy",
+   "type": "walk-in",
+   "date": "2027-01-29",
+   "time": "09:00",
+   "venue": "Hilton Garden Inn Venice Mestre San Giuliano, Via Orlanda, 1, 30173 Venezia VE, Italy",
+   "map": "https://maps.app.goo.gl/5GZpusfSkHuWEFrU8",
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
+  },
+  {
    "id": "emirates_chisinau_2027-01-30_walk-in",
    "airline": "emirates",
    "full": false,
@@ -1898,6 +1928,21 @@
    "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
    "month": "2027-01",
    "region": "South America"
+  },
+  {
+   "id": "emirates_minsk_2027-01-30_invite",
+   "airline": "emirates",
+   "full": false,
+   "city": "Minsk",
+   "country": "Belarus",
+   "type": "invite",
+   "date": "2027-01-30",
+   "time": "09:00",
+   "venue": null,
+   "map": null,
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
   },
   {
    "id": "emirates_toronto_2027-01-31_walk-in",
