@@ -1,25 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-30T12:52:51.351Z",
+ "updated": "2026-12-30T21:26:14.744Z",
  "sources": {
-  "emirates": {
-   "ok": true,
-   "checked": "2026-12-30T12:52:51.351Z",
-   "count": 103
-  },
   "etihad": {
    "ok": true,
-   "checked": "2026-12-30T12:52:51.351Z",
+   "checked": "2026-12-30T21:26:14.744Z",
    "count": 8
+  },
+  "emirates": {
+   "ok": true,
+   "checked": "2026-12-30T21:26:14.744Z",
+   "count": 103
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-30T12:52:51.351Z",
+   "checked": "2026-12-30T21:26:14.744Z",
    "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-30T12:52:51.351Z",
+   "checked": "2026-12-30T21:26:14.744Z",
    "count": 17
   }
  },
@@ -1017,7 +1017,7 @@
   {
    "id": "wizzair_kutaisi_2027-01-15_register",
    "airline": "wizzair",
-   "full": false,
+   "full": true,
    "city": "Kutaisi",
    "country": "Georgia",
    "type": "register",
@@ -1025,7 +1025,7 @@
    "time": "10:00",
    "venue": "Best Western Kutaisi, 11 Joseb Grishashvili Street, Kutaisi 4600, Georgia",
    "map": null,
-   "apply": "https://careers.wizzair.com/job/Kutaisi-Cabin-Crew-Recruitment-Day-Kutaisi-for-Kutaisi-Base-15-January-2027-4600/1468957133/",
+   "apply": "https://careers.wizzair.com/content/EventsCabinCrew/",
    "month": "2027-01",
    "region": "Europe"
   },
