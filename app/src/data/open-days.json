@@ -1,25 +1,25 @@
 {
  "version": 1,
- "updated": "2026-12-30T21:26:14.744Z",
+ "updated": "2026-12-31T13:09:12.829Z",
  "sources": {
-  "etihad": {
-   "ok": true,
-   "checked": "2026-12-30T21:26:14.744Z",
-   "count": 8
-  },
   "emirates": {
    "ok": true,
-   "checked": "2026-12-30T21:26:14.744Z",
-   "count": 103
+   "checked": "2026-12-31T13:09:12.829Z",
+   "count": 104
+  },
+  "etihad": {
+   "ok": true,
+   "checked": "2026-12-31T13:09:12.829Z",
+   "count": 8
   },
   "wizzair": {
    "ok": true,
-   "checked": "2026-12-30T21:26:14.744Z",
+   "checked": "2026-12-31T13:09:12.829Z",
    "count": 12
   },
   "ryanair": {
    "ok": true,
-   "checked": "2026-12-30T21:26:14.744Z",
+   "checked": "2026-12-31T13:09:12.829Z",
    "count": 17
   }
  },
@@ -1195,6 +1195,21 @@
    "region": "Europe"
   },
   {
+   "id": "emirates_sarajevo_2027-01-17_walk-in",
+   "airline": "emirates",
+   "full": false,
+   "city": "Sarajevo",
+   "country": "Bosnia and Herzegovina",
+   "type": "walk-in",
+   "date": "2027-01-17",
+   "time": "09:00",
+   "venue": "Swissôtel Sarajevo, Vrbanja 1 | 71000 Sarajevo | Bosnia and Herzegovina",
+   "map": "https://maps.app.goo.gl/kuYEw2j1hUfZ6j5y6",
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
+  },
+  {
    "id": "emirates_strasbourg_2027-01-17_walk-in",
    "airline": "emirates",
    "full": false,
@@ -1283,6 +1298,21 @@
    "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
    "month": "2027-01",
    "region": "North America"
+  },
+  {
+   "id": "emirates_athens_2027-01-19_walk-in",
+   "airline": "emirates",
+   "full": false,
+   "city": "Athens",
+   "country": "Greece",
+   "type": "walk-in",
+   "date": "2027-01-19",
+   "time": "09:00",
+   "venue": "Divani Caravel, 2 Vassileos Alexandrou ave. 16121 Athens, Greece",
+   "map": "https://maps.app.goo.gl/asc2RAtR7K4i8ERt7",
+   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
+   "month": "2027-01",
+   "region": "Europe"
   },
   {
    "id": "emirates_krakow_2027-01-19_walk-in",
@@ -1640,21 +1670,6 @@
    "time": "09:00",
    "venue": "DoubleTree by Hilton Manchester - One Piccadilly Place, 1 Auburn Street, Manchester, M1 3DG",
    "map": "https://maps.app.goo.gl/CHJSpAdrQpZqf12J6",
-   "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
-   "month": "2027-01",
-   "region": "Europe"
-  },
-  {
-   "id": "emirates_sarajevo_2027-01-25_walk-in",
-   "airline": "emirates",
-   "full": false,
-   "city": "Sarajevo",
-   "country": "Bosnia and Herzegovina",
-   "type": "walk-in",
-   "date": "2027-01-25",
-   "time": "09:00",
-   "venue": "Swissôtel Sarajevo, Vrbanja 1 | 71000 Sarajevo | Bosnia and Herzegovina",
-   "map": "https://maps.app.goo.gl/kuYEw2j1hUfZ6j5y6",
    "apply": "https://www.emiratesgroupcareers.com/cabin-crew/",
    "month": "2027-01",
    "region": "Europe"
